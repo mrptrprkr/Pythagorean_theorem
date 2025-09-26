@@ -9,4 +9,4 @@ b = float(input("Enter side b: "))
 # Calculate the hypotenuse
 c = math.sqrt(a**2 + b**2)
 
-print(f"The hypotenuse is: {c}")
+print(f"The hypotenuse is as follows: {c}")
